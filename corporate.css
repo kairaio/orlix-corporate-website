@@ -1,0 +1,56 @@
+:root{--navy:#071426;--navy-2:#102743;--blue:#287db8;--blue-light:#8dc9ef;--ink:#eef4fa;--muted:#b8c7d8;--line:rgba(194,215,235,.18);--surface:#0c1d33;--white:#fff;--max:1200px}
+html{background:#071426;color-scheme:dark}
+body{background:#071426!important;color:#eaf1f8!important}
+a{color:inherit}
+.site-header,header{background:rgba(7,20,38,.97)!important;color:#fff!important;border-bottom:1px solid rgba(194,215,235,.16)!important;backdrop-filter:blur(16px)}
+.brand,.links,.main-nav,.menu,.menu-toggle{color:#fff!important}
+.brand .mark{display:none!important}
+.main-nav a,.links a,.mobile a,.mobile-nav a{color:#d5e1ed!important}
+.main-nav a:hover,.links a:hover,.main-nav a[aria-current=page],.links a[aria-current=page]{color:#8dc9ef!important}
+.header-cta,.contact,.button,.btn{background:#1769aa!important;border-color:#287db8!important;color:#fff!important}
+.menu-toggle,.menu{font-size:13px!important;font-weight:700!important;letter-spacing:.08em!important}
+.mobile,.mobile-nav{background:#0b1d33!important;border-color:rgba(194,215,235,.18)!important}
+.mobile a,.mobile-nav a{border-color:rgba(194,215,235,.12)!important}
+.hero{background:#071426!important;color:#fff!important}
+.hero:before,.hero:after{background:linear-gradient(90deg,rgba(4,14,27,.98),rgba(7,20,38,.88) 58%,rgba(7,20,38,.58))!important}
+.hero h1,.hero h2,.hero .section-title{color:#fff!important}
+.hero p,.hero .lead{color:#d0dce8!important}
+.hero .crumb{color:#afc2d5!important}
+.hero .crumb a{color:#fff!important}
+.eyebrow,.kicker,.section-label{color:#8dc9ef!important}
+.section,section{background:#071426!important;color:#eaf1f8!important}
+.section-soft,.alt{background:#0d2038!important}
+.section-dark{background:#050f1d!important}
+.section-title,h2,h3,.challenge h3,.solution-card h3,.industry strong,.approach-card h3,.card h3,.principle h3{color:#f5f8fc!important}
+.section-intro,.lead,.challenge p,.solution-card p,.approach-card p,.card p,.principle p,.contact-detail,.insights-panel p{color:#bdcada!important}
+.challenge-grid,.principles{background:rgba(194,215,235,.14)!important;border-color:rgba(194,215,235,.14)!important}
+.challenge,.solution-card,.industry,.card,.principle,.status-panel,.insights-panel{background:#122944!important;border-color:rgba(194,215,235,.18)!important;color:#eaf1f8!important}
+.challenge-content,.solution-content,.card-body{background:#122944!important}
+.challenge>img,.solution-card>img,.industry img{filter:saturate(.82) brightness(.84)}
+.text-link,.text-link:hover{color:#8dc9ef!important}
+.solution-foot,.text-link,.footer-links a{color:#8dc9ef!important}
+.core-feature{border-color:rgba(194,215,235,.2)!important}
+.architecture{background:#0b1d33!important;border-color:rgba(194,215,235,.2)!important}
+.architecture-top{background:#1769aa!important}
+.architecture-grid div{border-color:rgba(194,215,235,.25)!important;color:#e8f1f9!important}
+.industry{background:#122944!important}
+.insights-panel{background:#122944!important}
+.contact-band,.cta{background:#102743!important;color:#fff!important}
+.contact-band .section-title,.cta h2{color:#fff!important}
+.contact-detail,.cta p{color:#c0cedd!important}
+.site-footer,footer{background:#040d19!important;color:#b8c7d8!important}
+.footer-brand,.footer-column h2,.foot strong{color:#fff!important}
+.footer-description,.footer-links,.foot p{color:#b1c2d3!important}
+.footer-bottom,.copyright{border-color:rgba(194,215,235,.16)!important;color:#91a7bd!important}
+.visual-card{background:rgba(13,32,56,.96)!important;color:#edf4fb!important;border-color:#287db8!important}
+.visual-card h2{color:#fff!important}
+.visual-card p{color:#c1cfdd!important}
+.visual-card a{color:#8dc9ef!important}
+.card-visual{background:#102743!important}
+.card-visual:before,.card-visual:after{display:none!important}
+.status-panel h3{color:#fff!important}
+.status-panel p{color:#c1cfdd!important}
+.status-dot{background:#8dc9ef!important}
+.pill{background:#1b3b5b!important;color:#d8e8f6!important}
+a:focus-visible,button:focus-visible{outline:2px solid #8dc9ef!important;outline-offset:3px}
+@media(max-width:720px){.mobile-nav.is-open,.mobile.open{background:#0b1d33!important}}
