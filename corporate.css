@@ -177,3 +177,54 @@ a:focus-visible,button:focus-visible{outline:2px solid #65baff!important;outline
 input,textarea,select{background:#0a1728!important;color:#edf5ff!important;border-color:#344b65!important}
 hr{border-color:#263a52!important}
 @media(max-width:720px){.mobile-nav.is-open,.mobile.open{background:#0b1728!important}}
+
+
+/* Global dark-surface normalization — overrides legacy page-level light styles */
+:root{color-scheme:dark!important}
+html,body,#app{background-color:#07111f!important;color:#e8f0fa!important}
+main,main section,main article,main aside{color:#e8f0fa}
+main section:not(.hero):not(.dark):not(.section-dark):not(.cta):not(.contact-band),
+main section:not(.hero):not(.dark):not(.section-dark):not(.cta):not(.contact-band)>.wrap,
+main section:not(.hero):not(.dark):not(.section-dark):not(.cta):not(.contact-band)>.container{background-color:transparent!important}
+main section.pale,main section.alt,main section.section-soft,
+main .pale,main .alt,main .section-soft{background:#0b1728!important;color:#e8f0fa!important}
+main .statement,main .principle,main .principle-note,main .principle-card,
+main .governance article,main .operating article,main .commitments article,
+main .portrait,main .panel,main .info-card,main .content-card,
+main .feature-card,main .service-card,main .case-card,main .value-card,
+main .mission-card,main .vision-card{background:#0d1c30!important;color:#e8f0fa!important;border-color:#263a52!important}
+main .statement p,main .principle p,main .principle-note p,
+main .governance article p,main .operating article p,main .commitments article p,
+main .portrait p,main .panel p,main .info-card p,main .content-card p,
+main .feature-card p,main .service-card p,main .case-card p{color:#afbed0!important}
+main .cta,main .contact-band,main .contact-section{background:#10243b!important;color:#edf5ff!important}
+main .cta h1,main .cta h2,main .cta h3,main .contact-band h1,main .contact-band h2,main .contact-section h2{color:#f4f8fc!important}
+main .cta p,main .contact-band p,main .contact-section p{color:#c0cede!important}
+main h1,main h2,main h3,main h4,main strong{color:#edf5ff}
+main p,main li,main .lead,main .description,main .note{color:#afbed0}
+main a:not(.button):not(.btn):not(.header-cta){color:#8dcaff}
+main .crumb,main .breadcrumb{color:#9fb1c6!important}
+main .crumb a,main .breadcrumb a{color:#dcecff!important}
+main hr,main .divider{border-color:#263a52!important}
+main table{color:#dce7f3!important;border-color:#263a52!important}
+main th,main td{border-color:#263a52!important}
+main th{background:#10243b!important;color:#f4f8fc!important}
+main tr:nth-child(even){background:#0b1728!important}
+main input,main textarea,main select{background:#0a1728!important;color:#edf5ff!important;border-color:#344b65!important}
+main label{color:#c4d1e0!important}
+/* Catch legacy inline light backgrounds without affecting photographic media */
+main [style*="background:#fff"],main [style*="background: #fff"],
+main [style*="background-color:#fff"],main [style*="background-color: #fff"],
+main [style*="background:white"],main [style*="background: white"],
+main [style*="background-color:white"],main [style*="background-color: white"],
+main [style*="background: rgb(255"],main [style*="background-color: rgb(255"]{
+ background:#0d1c30!important;color:#e8f0fa!important;border-color:#263a52!important
+}
+main [style*="color:#0B1F3A"],main [style*="color: #0B1F3A"],
+main [style*="color:#0b1f3a"],main [style*="color: #0b1f3a"],
+main [style*="color:#17283e"],main [style*="color: #17283e"]{color:#edf5ff!important}
+.site-header,header.site-header,body>header,footer,footer.site-footer{background:#030a14!important;color:#d5e0ed!important}
+@media(max-width:720px){
+ .mobile,.mobile-nav,.mobile-nav.is-open{background:#0b1728!important;color:#e8f0fa!important}
+ .mobile a,.mobile-nav a{color:#d6e1ee!important;border-color:#24364d!important}
+}
