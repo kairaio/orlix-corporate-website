@@ -119,3 +119,61 @@ a:focus-visible,button:focus-visible{outline:2px solid #1769aa!important;outline
 .brand{display:inline-flex;align-items:center;gap:10px!important;line-height:1}.brand-name{display:inline-block;color:#081d35;font:800 20px/1 Manrope,sans-serif;letter-spacing:.16em}
 .brand-symbol{display:block;width:48px;height:48px;object-fit:contain;flex:0 0 auto}
 @media(max-width:720px){.brand-symbol{width:42px;height:42px}.brand-name{font-size:18px;letter-spacing:.14em}}
+
+
+/* ORLIX dark corporate theme */
+:root{color-scheme:dark;--navy:#050d1a;--navy-2:#0b1b31;--blue:#2588f5;--blue-light:#8ccaff;--ink:#e8f0fa;--muted:#a7b6c9;--line:#24364d;--surface:#0b1728;--white:#f4f8fc}
+html,body{background:#07111f!important;color:#e8f0fa!important}
+body{background:linear-gradient(180deg,#07111f 0%,#0a1626 100%)!important}
+.site-header,header.site-header,header{background:rgba(5,13,26,.96)!important;color:#f4f8fc!important;border-bottom:1px solid #22354c!important}
+.brand,.brand-name,.main-nav,.menu-toggle{color:#f4f8fc!important}
+.main-nav a,.mobile-nav a,.links a,.footlinks a{color:#c4d1e0!important}
+.main-nav a:hover,.main-nav a:focus-visible,.mobile-nav a:hover,.links a:hover,.footlinks a:hover{color:#72bdff!important}
+.mobile-nav,.mobile{background:#0b1728!important;border-color:#24364d!important;box-shadow:0 18px 38px rgba(0,0,0,.35)!important}
+.mobile-nav a,.mobile a{border-color:#24364d!important;color:#d6e1ee!important}
+.header-cta,.button,.btn,.contact{background:#1769c2!important;border-color:#318be8!important;color:#fff!important}
+.header-cta:hover,.button:hover,.btn:hover,.contact:hover{background:#0f58a8!important}
+.button-light{background:#eaf4ff!important;border-color:#eaf4ff!important;color:#07182d!important}
+.button-light:hover{background:#cfe7ff!important;border-color:#cfe7ff!important;color:#07182d!important}
+.button-ghost{background:transparent!important;border-color:rgba(210,230,250,.6)!important;color:#f4f8fc!important}
+.hero,.dark,.section-dark{background:#050e1c!important;color:#f4f8fc!important}
+.hero:before,.hero:after{background:linear-gradient(90deg,rgba(3,10,20,.98),rgba(4,15,29,.84),rgba(4,15,29,.58))!important}
+.hero h1,.hero h2,.hero h3,.hero .section-title,.dark h1,.dark h2,.dark h3,.section-dark h1,.section-dark h2,.section-dark h3{color:#f4f8fc!important}
+.hero p,.hero .lead,.dark p,.section-dark p{color:#c0cede!important}
+.eyebrow,.kicker,.section-label{color:#79c4ff!important}
+.section,.pale,main section{background:transparent!important;color:#e8f0fa!important}
+.section-soft,.alt,.pale{background:#0b1728!important;color:#e8f0fa!important}
+.section-title,h1,h2,h3,.challenge h3,.solution-card h3,.industry strong,.approach-card h3{color:#edf5ff!important}
+.section-intro,.lead,.challenge p,.solution-card p,.approach-card p,.contact-detail,.insights-panel p,main p{color:#afbed0}
+.challenge-grid{background:transparent!important;border-color:#263a52!important}
+.challenge,.solution-card,.industry,.governance article,.operating article,.commitments article,.principle-note,.insights-panel,.architecture,.statement,.portrait{background:#0d1c30!important;color:#e8f0fa!important;border-color:#263a52!important}
+.challenge-content,.solution-content{background:transparent!important}
+.challenge h3,.solution-card h3,.governance h3,.operating h3,.commitments h3{color:#edf5ff!important}
+.challenge p,.solution-card p,.governance p,.operating p,.commitments p{color:#afbed0!important}
+.solution-card{border-top-color:#263a52!important}
+.solution-card:hover,.challenge:hover{border-color:#3979b5!important;box-shadow:0 18px 48px rgba(0,0,0,.28)!important}
+.industry{border-top-color:#263a52!important}
+.industry strong{color:#e5effa!important;background:transparent!important}
+.core-feature{border-color:#344b65!important}
+.architecture-top{color:#f3f8ff!important;border-color:#3c5875!important}
+.architecture-grid div{color:#dce9f7!important;border-color:#344b65!important}
+.text-link,.solution-foot,.text-link a{color:#79c4ff!important}
+.contact-band,.cta,.contact-section{background:#10243b!important;color:#edf5ff!important}
+.contact-band .section-title,.cta h2,.contact-section h2{color:#fff!important}
+.contact-band p,.cta p,.contact-section p{color:#c0cede!important}
+.site-footer,footer.site-footer,footer{background:#030a14!important;color:#b9c9da!important;border-top:1px solid #203249!important}
+.footer-brand,.footer-column h2,footer strong,footer h2{color:#f4f8fc!important}
+.footer-description,.footer-links,.footer-bottom,footer p{color:#9fb1c6!important}
+.footer-bottom{border-color:#24364d!important}
+.visual-card{background:transparent!important;color:#edf5ff!important}
+.visual-card h2{color:#f4f8fc!important}
+.visual-card p{color:#c0cede!important}
+.visual-card a{color:#8dccff!important}
+.brand-name{color:#f5f9ff!important}
+.portrait{background:linear-gradient(145deg,#10243b,#0a1728)!important}
+.portrait span{color:#a9d8ff!important}
+a{color:#8dcaff}
+a:focus-visible,button:focus-visible{outline:2px solid #65baff!important;outline-offset:3px}
+input,textarea,select{background:#0a1728!important;color:#edf5ff!important;border-color:#344b65!important}
+hr{border-color:#263a52!important}
+@media(max-width:720px){.mobile-nav.is-open,.mobile.open{background:#0b1728!important}}
