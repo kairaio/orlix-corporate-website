@@ -116,6 +116,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #1769aa!important;outline
 .statement h2 a{color:#ffffff!important}
 
 /* Official ORLIX symbol identity */
-.brand{display:inline-flex;align-items:center;gap:0!important;line-height:1}
+.brand{display:inline-flex;align-items:center;gap:10px!important;line-height:1}.brand-name{display:inline-block;color:#081d35;font:800 20px/1 Manrope,sans-serif;letter-spacing:.16em}
 .brand-symbol{display:block;width:48px;height:48px;object-fit:contain;flex:0 0 auto}
-@media(max-width:720px){.brand-symbol{width:42px;height:42px}}
+@media(max-width:720px){.brand-symbol{width:42px;height:42px}.brand-name{font-size:18px;letter-spacing:.14em}}
