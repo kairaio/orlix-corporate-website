@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
-
 /* PAGE-SCOPED LEGACY COMPONENT RULES: home */
 
 body[data-page="home"]{--navy:#0b1f3a;--navy-2:#102b4c;--blue:#1769aa;--blue-light:#eaf4fb;--ink:#17283e;--muted:#62748a;--line:#dce5ed;--surface:#f4f7fa;--white:#fff;--max:1200px;--shadow:0 24px 70px rgba(8,31,58,.12)}
