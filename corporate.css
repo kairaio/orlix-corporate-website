@@ -110,3 +110,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #1769aa!important;outline
  .insights-panel{padding-left:22px!important}
 }
 @media(max-width:390px){.solution-card{grid-template-columns:84px minmax(0,1fr)}.solution-card>img{width:84px;height:84px}}
+
+/* Vision & Mission: maintain white contrast inside the dark Strategic Intent panel */
+.statement h2,
+.statement h2 a{color:#ffffff!important}
