@@ -228,3 +228,23 @@ main [style*="color:#17283e"],main [style*="color: #17283e"]{color:#edf5ff!impor
  .mobile,.mobile-nav,.mobile-nav.is-open{background:#0b1728!important;color:#e8f0fa!important}
  .mobile a,.mobile-nav a{color:#d6e1ee!important;border-color:#24364d!important}
 }
+
+
+/* Vision & Mission page — remove remaining light mission panels */
+main .principles{
+ background:#263a52!important;
+ border:1px solid #263a52!important;
+ gap:1px!important;
+}
+main .principle{
+ background:#0d1c30!important;
+ color:#e8f0fa!important;
+ border:0!important;
+}
+main .principle h3{color:#f0f6ff!important}
+main .principle p{color:#b5c4d5!important}
+main .alt{background:#0a1626!important;color:#e8f0fa!important}
+main .cta{background:#10243b!important;color:#edf5ff!important}
+main .cta h2{color:#f4f8fc!important}
+main .cta p{color:#c0cede!important}
+main .cta .kicker{color:#79c4ff!important}
