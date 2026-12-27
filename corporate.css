@@ -1,56 +1,59 @@
-:root{--navy:#071426;--navy-2:#102743;--blue:#287db8;--blue-light:#8dc9ef;--ink:#eef4fa;--muted:#b8c7d8;--line:rgba(194,215,235,.18);--surface:#0c1d33;--white:#fff;--max:1200px}
-html{background:#071426;color-scheme:dark}
-body{background:#071426!important;color:#eaf1f8!important}
+:root{--navy:#081d35;--navy-2:#123456;--blue:#1769aa;--blue-light:#8dc9ef;--ink:#17283e;--muted:#62748a;--line:#dce5ed;--surface:#f3f6f9;--white:#fff;--max:1200px}
+html{background:#fff;color-scheme:light;scroll-behavior:smooth}
+body{background:#fff!important;color:var(--ink)!important}
 a{color:inherit}
-.site-header,header{background:rgba(7,20,38,.97)!important;color:#fff!important;border-bottom:1px solid rgba(194,215,235,.16)!important;backdrop-filter:blur(16px)}
-.brand,.links,.main-nav,.menu,.menu-toggle{color:#fff!important}
-.brand .mark{display:none!important}
-.main-nav a,.links a,.mobile a,.mobile-nav a{color:#d5e1ed!important}
-.main-nav a:hover,.links a:hover,.main-nav a[aria-current=page],.links a[aria-current=page]{color:#8dc9ef!important}
-.header-cta,.contact,.button,.btn{background:#1769aa!important;border-color:#287db8!important;color:#fff!important}
-.menu-toggle,.menu{font-size:13px!important;font-weight:700!important;letter-spacing:.08em!important}
-.mobile,.mobile-nav{background:#0b1d33!important;border-color:rgba(194,215,235,.18)!important}
-.mobile a,.mobile-nav a{border-color:rgba(194,215,235,.12)!important}
-.hero{background:#071426!important;color:#fff!important}
-.hero:before,.hero:after{background:linear-gradient(90deg,rgba(4,14,27,.98),rgba(7,20,38,.88) 58%,rgba(7,20,38,.58))!important}
+.site-header,header.site-header{background:rgba(255,255,255,.97)!important;color:var(--navy)!important;border-bottom:1px solid #dce5ed!important;backdrop-filter:blur(16px)}
+.brand,.main-nav,.menu-toggle{color:var(--navy)!important}
+.main-nav a,.mobile-nav a{color:#465970!important}
+.main-nav a:hover,.main-nav a:focus-visible,.mobile-nav a:hover{color:var(--blue)!important}
+.header-cta,.button,.btn{background:#1769aa!important;border-color:#1769aa!important;color:#fff!important}
+.header-cta:hover,.button:hover,.btn:hover{background:#10578f!important;border-color:#10578f!important}
+.button-light{background:#fff!important;border-color:#fff!important;color:#081d35!important}
+.button-light:hover{background:#eaf4fb!important;border-color:#eaf4fb!important}
+.button-ghost{background:transparent!important;border-color:rgba(255,255,255,.65)!important;color:#fff!important}
+.button-ghost:hover{background:#fff!important;border-color:#fff!important;color:#081d35!important}
+.menu-toggle{font-size:13px!important;font-weight:700!important;letter-spacing:.08em!important}
+.mobile-nav{background:#fff!important;border-color:#dce5ed!important;box-shadow:0 15px 25px rgba(11,31,58,.09)}
+.mobile-nav a{border-color:#edf1f5!important}
+.hero{background:#081d35!important;color:#fff!important}
+.hero:before{background:linear-gradient(90deg,rgba(5,19,37,.98) 0%,rgba(5,19,37,.92) 42%,rgba(5,19,37,.58) 100%)!important}
 .hero h1,.hero h2,.hero .section-title{color:#fff!important}
 .hero p,.hero .lead{color:#d0dce8!important}
-.hero .crumb{color:#afc2d5!important}
-.hero .crumb a{color:#fff!important}
-.eyebrow,.kicker,.section-label{color:#8dc9ef!important}
-.section,section{background:#071426!important;color:#eaf1f8!important}
-.section-soft,.alt{background:#0d2038!important}
-.section-dark{background:#050f1d!important}
-.section-title,h2,h3,.challenge h3,.solution-card h3,.industry strong,.approach-card h3,.card h3,.principle h3{color:#f5f8fc!important}
-.section-intro,.lead,.challenge p,.solution-card p,.approach-card p,.card p,.principle p,.contact-detail,.insights-panel p{color:#bdcada!important}
-.challenge-grid,.principles{background:rgba(194,215,235,.14)!important;border-color:rgba(194,215,235,.14)!important}
-.challenge,.solution-card,.industry,.card,.principle,.status-panel,.insights-panel{background:#122944!important;border-color:rgba(194,215,235,.18)!important;color:#eaf1f8!important}
-.challenge-content,.solution-content,.card-body{background:#122944!important}
-.challenge>img,.solution-card>img,.industry img{filter:saturate(.82) brightness(.84)}
-.text-link,.text-link:hover{color:#8dc9ef!important}
-.solution-foot,.text-link,.footer-links a{color:#8dc9ef!important}
-.core-feature{border-color:rgba(194,215,235,.2)!important}
-.architecture{background:#0b1d33!important;border-color:rgba(194,215,235,.2)!important}
+.eyebrow,.kicker{color:#9bd3f4!important}
+.section{background:#fff!important;color:var(--ink)!important}
+.section-soft,.alt{background:#f3f6f9!important;color:var(--ink)!important}
+.section-dark{background:#081d35!important;color:#eaf1f8!important}
+.section-label{color:#1769aa!important}
+.section-dark .section-label{color:#8dc9ef!important}
+.section-title,h2,h3,.challenge h3,.solution-card h3,.industry strong,.approach-card h3{color:#102b49!important}
+.section-dark .section-title,.section-dark h2,.section-dark h3{color:#fff!important}
+.section-intro,.challenge p,.solution-card p,.approach-card p,.contact-detail,.insights-panel p{color:#62748a!important}
+.section-dark .section-intro,.section-dark .core-feature span{color:#c2d1df!important}
+.challenge-grid{background:#dce5ed!important;border-color:#dce5ed!important}
+.challenge,.solution-card,.industry{background:#fff!important;border-color:#dce5ed!important;color:#17283e!important}
+.challenge-content,.solution-content{background:#fff!important}
+.challenge>img,.solution-card>img,.industry img{filter:none}
+.challenge,.solution-card,.industry{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.challenge:hover,.solution-card:hover{box-shadow:0 18px 48px rgba(8,31,58,.1)!important}
+.text-link,.solution-foot{color:#1769aa!important}
+.core-feature{border-color:rgba(194,215,235,.23)!important}
+.architecture{background:#0b2541!important;border-color:rgba(194,215,235,.2)!important}
 .architecture-top{background:#1769aa!important}
 .architecture-grid div{border-color:rgba(194,215,235,.25)!important;color:#e8f1f9!important}
-.industry{background:#122944!important}
-.insights-panel{background:#122944!important}
-.contact-band,.cta{background:#102743!important;color:#fff!important}
-.contact-band .section-title,.cta h2{color:#fff!important}
-.contact-detail,.cta p{color:#c0cedd!important}
-.site-footer,footer{background:#040d19!important;color:#b8c7d8!important}
-.footer-brand,.footer-column h2,.foot strong{color:#fff!important}
-.footer-description,.footer-links,.foot p{color:#b1c2d3!important}
-.footer-bottom,.copyright{border-color:rgba(194,215,235,.16)!important;color:#91a7bd!important}
-.visual-card{background:rgba(13,32,56,.96)!important;color:#edf4fb!important;border-color:#287db8!important}
-.visual-card h2{color:#fff!important}
-.visual-card p{color:#c1cfdd!important}
-.visual-card a{color:#8dc9ef!important}
-.card-visual{background:#102743!important}
-.card-visual:before,.card-visual:after{display:none!important}
-.status-panel h3{color:#fff!important}
-.status-panel p{color:#c1cfdd!important}
-.status-dot{background:#8dc9ef!important}
-.pill{background:#1b3b5b!important;color:#d8e8f6!important}
-a:focus-visible,button:focus-visible{outline:2px solid #8dc9ef!important;outline-offset:3px}
-@media(max-width:720px){.mobile-nav.is-open,.mobile.open{background:#0b1d33!important}}
+.industry{background:#fff!important}
+.insights-panel{background:#fff!important;border-color:#dce5ed!important}
+.contact-band{background:#eaf1f7!important;color:#17283e!important}
+.contact-band .section-title{color:#102b49!important}
+.contact-detail{color:#62748a!important}
+.site-footer,footer.site-footer{background:#07172b!important;color:#b9c7d6!important}
+.footer-brand,.footer-column h2{color:#fff!important}
+.footer-description,.footer-links{color:#b1c2d3!important}
+.footer-links a:hover{color:#fff!important}
+.footer-bottom{border-color:rgba(255,255,255,.14)!important;color:#91a4b9!important}
+.visual-card{background:rgba(255,255,255,.97)!important;color:#17283e!important;border-color:#4aa1d8!important}
+.visual-card h2{color:#081d35!important}
+.visual-card p{color:#62748a!important}
+.visual-card a{color:#1769aa!important}
+a:focus-visible,button:focus-visible{outline:2px solid #1769aa!important;outline-offset:3px}
+@media(max-width:720px){.mobile-nav.is-open{background:#fff!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
